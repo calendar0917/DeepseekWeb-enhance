@@ -160,6 +160,13 @@ python server.py
 - 首次发布会返回该站点的 owner token，后续更新、删除站点需要它；预设本身不保存 token。
 - 本次仅验证本地预设安装流程（pytest），未在 DeepSeek 网页端实际调用发布工具。
 
+### Health Vietnam 医学指南与计算器预设
+
+在 **MCP 服务器 → 工具预设** 中选择 **Health Vietnam 医学指南与计算器**，直接点击 **安装** 即可，无需填写 Key。安装会连接 `https://healthvietnam.com/mcp`（Streamable HTTP，只读），提供 12 个工具（覆盖循证医学指南、知识图谱、37 个无状态临床/健康公式与 WHO 亚太指标切点方法学、15 语种医疗名录），配套 5 个可安装 `SKILL.md` 技能与 16 个核心浏览器计算器（仓库：<https://github.com/healthvietnam/healthvietnam.com>）。
+
+- 仅作健康科普与公式参考，不能替代执业医师临床诊疗建议；请勿在查询中发送个人隐私病历（PII/PHI），仅传去标识化数值参数。
+- 本次通过 `pytest` 验证了预设列表与无参数安装逻辑，未在 DeepSeek 网页端发起真实医疗工具调用。
+
 ### 工具调用方式
 
 在对话中让 DeepSeek 输出特定格式即可触发工具调用：
