@@ -7,7 +7,10 @@
       "category": "开发",
       "config": {
         "command": "npx",
-        "args": ["-y", "@upstash/context7-mcp"]
+        "args": [
+          "-y",
+          "@upstash/context7-mcp"
+        ]
       },
       "params": []
     },
@@ -18,7 +21,10 @@
       "category": "网络",
       "config": {
         "command": "npx",
-        "args": ["-y", "@modelcontextprotocol/server-fetch"]
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-fetch"
+        ]
       },
       "params": []
     },
@@ -29,7 +35,10 @@
       "category": "AI",
       "config": {
         "command": "npx",
-        "args": ["-y", "@modelcontextprotocol/server-memory"]
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-memory"
+        ]
       },
       "params": []
     },
@@ -40,7 +49,10 @@
       "category": "AI",
       "config": {
         "command": "npx",
-        "args": ["-y", "@modelcontextprotocol/server-sequential-thinking"]
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-sequential-thinking"
+        ]
       },
       "params": []
     },
@@ -51,10 +63,19 @@
       "category": "文件",
       "config": {
         "command": "npx",
-        "args": ["-y", "@modelcontextprotocol/server-filesystem", "{{PATH}}"]
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-filesystem",
+          "{{PATH}}"
+        ]
       },
       "params": [
-        {"key": "PATH", "label": "目录路径", "placeholder": "/home/user/docs", "required": true}
+        {
+          "key": "PATH",
+          "label": "目录路径",
+          "placeholder": "/home/user/docs",
+          "required": true
+        }
       ]
     },
     {
@@ -64,11 +85,22 @@
       "category": "开发",
       "config": {
         "command": "npx",
-        "args": ["-y", "@modelcontextprotocol/server-github"],
-        "env": {"GITHUB_PERSONAL_ACCESS_TOKEN": "{{GITHUB_TOKEN}}"}
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-github"
+        ],
+        "env": {
+          "GITHUB_PERSONAL_ACCESS_TOKEN": "{{GITHUB_TOKEN}}"
+        }
       },
       "params": [
-        {"key": "GITHUB_TOKEN", "label": "GitHub Token", "placeholder": "ghp_xxx", "required": true, "secret": true}
+        {
+          "key": "GITHUB_TOKEN",
+          "label": "GitHub Token",
+          "placeholder": "ghp_xxx",
+          "required": true,
+          "secret": true
+        }
       ]
     },
     {
@@ -78,11 +110,22 @@
       "category": "网络",
       "config": {
         "command": "npx",
-        "args": ["-y", "@modelcontextprotocol/server-brave-search"],
-        "env": {"BRAVE_API_KEY": "{{BRAVE_API_KEY}}"}
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-brave-search"
+        ],
+        "env": {
+          "BRAVE_API_KEY": "{{BRAVE_API_KEY}}"
+        }
       },
       "params": [
-        {"key": "BRAVE_API_KEY", "label": "Brave API Key", "placeholder": "BSAxxx", "required": true, "secret": true}
+        {
+          "key": "BRAVE_API_KEY",
+          "label": "Brave API Key",
+          "placeholder": "BSAxxx",
+          "required": true,
+          "secret": true
+        }
       ]
     },
     {
@@ -92,10 +135,19 @@
       "category": "数据",
       "config": {
         "command": "npx",
-        "args": ["-y", "@modelcontextprotocol/server-sqlite", "{{DB_PATH}}"]
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-sqlite",
+          "{{DB_PATH}}"
+        ]
       },
       "params": [
-        {"key": "DB_PATH", "label": "数据库文件路径", "placeholder": "/home/user/data.db", "required": true}
+        {
+          "key": "DB_PATH",
+          "label": "数据库文件路径",
+          "placeholder": "/home/user/data.db",
+          "required": true
+        }
       ]
     },
     {
@@ -128,6 +180,17 @@
       "config": {
         "type": "http",
         "url": "https://deed.page/mcp"
+      },
+      "params": []
+    },
+    {
+      "id": "health-vietnam",
+      "name": "Health Vietnam 医学指南与计算器",
+      "description": "免密钥远端 MCP（https://healthvietnam.com/mcp）：12 个只读工具，涵盖循证医学指南、16 个 WHO 亚太临床计算器（37 个无状态公式）与 15 语种医疗名录。",
+      "category": "健康",
+      "config": {
+        "type": "http",
+        "url": "https://healthvietnam.com/mcp"
       },
       "params": []
     }
