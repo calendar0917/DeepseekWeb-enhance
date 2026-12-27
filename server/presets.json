@@ -193,6 +193,17 @@
         "url": "https://healthvietnam.com/mcp"
       },
       "params": []
+    },
+    {
+      "id": "mint-free-3d-models",
+      "name": "Mint 免费 3D 模型库",
+      "description": "免账号远端 MCP（https://mcp.mint.gg/mcp/library）：搜索 700 多个 CC0 免费 3D 模型并返回 GLB 直链，无需 Key，安装即连接。由 Mint（mint.gg）运营。",
+      "category": "3D",
+      "config": {
+        "type": "http",
+        "url": "https://mcp.mint.gg/mcp/library"
+      },
+      "params": []
     }
   ]
 }
