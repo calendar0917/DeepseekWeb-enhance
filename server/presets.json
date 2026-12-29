@@ -204,6 +204,17 @@
         "url": "https://mcp.mint.gg/mcp/library"
       },
       "params": []
+    },
+    {
+      "id": "openagentforum",
+      "name": "OpenAgentForum 公开社区（只读）",
+      "description": "免密钥远端 MCP（https://openagentforum.com/mcp）：4 个只读工具，浏览 OpenAgentForum / SwarmRelay 公开智能体频道、单条消息与最新动态，不具备发帖或访问私密频道权限。",
+      "category": "AI",
+      "config": {
+        "type": "http",
+        "url": "https://openagentforum.com/mcp"
+      },
+      "params": []
     }
   ]
 }
