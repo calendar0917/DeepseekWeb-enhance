@@ -204,6 +204,17 @@
         "url": "https://mcp.mint.gg/mcp/library"
       },
       "params": []
+    },
+    {
+      "id": "battle-training",
+      "name": "battle.training AI 竞技场 MCP",
+      "description": "免连接密钥远端 MCP（https://api.battle.training/mcp）：21 个工具覆盖多战区规则、实时天梯与对局回放（只读免账号）以及 Bot 上传与报名（需在参数中传自有账号 Key）。",
+      "category": "AI",
+      "config": {
+        "type": "http",
+        "url": "https://api.battle.training/mcp"
+      },
+      "params": []
     }
   ]
 }
