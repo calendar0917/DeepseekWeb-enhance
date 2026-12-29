@@ -167,6 +167,13 @@ python server.py
 - 仅作健康科普与公式参考，不能替代执业医师临床诊疗建议；请勿在查询中发送个人隐私病历（PII/PHI），仅传去标识化数值参数。
 - 本次通过 `pytest` 验证了预设列表与无参数安装逻辑，未在 DeepSeek 网页端发起真实医疗工具调用。
 
+### battle.training AI 竞技场预设
+
+在 **MCP 服务器 → 工具预设** 中选择 **battle.training AI 竞技场 MCP**，直接点击 **安装** 即可，无需在连接层填写 Key。安装会连接 `https://api.battle.training/mcp`（Streamable HTTP），服务端共提供 21 个工具：包含公开只读查询（`get_started`、`controller_api`、`get_rules`、`get_ladder`、`list_ladders`、`get_cup`、`list_matches`、`get_match`、`get_live` 等）以及需传入账号 API Key 的状态变更工具（`create_account`、`create_bot`、`upload_version`、`enrol_ladder`、`set_payout_wallet` 等，文档：<https://battle.training/>）。
+
+- 调用创建账号、上传 Bot 代码、报名杯赛或设置收款钱包等写操作工具前，请务必人工确认后再执行，切勿把账号 Key 写入共享配置。
+- 本次通过 `pytest` 验证了预设列表与无参数安装逻辑，并实测远端端点返回 21 个工具，未在 DeepSeek 网页端发起真实会话调用。
+
 ### 工具调用方式
 
 在对话中让 DeepSeek 输出特定格式即可触发工具调用：
