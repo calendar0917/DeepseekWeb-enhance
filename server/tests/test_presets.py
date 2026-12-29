@@ -103,6 +103,23 @@ class TestPresetAPI:
         assert "headers" not in config
         assert "env" not in config
 
+    def test_openagentforum_installs_without_params_or_headers(
+        self, client: TestClient, monkeypatch: pytest.MonkeyPatch,
+    ) -> None:
+        from unittest.mock import AsyncMock
+        from server import external_proxy
+
+        start = AsyncMock(return_value={"ok": True, "tools": []})
+        monkeypatch.setattr(external_proxy, "add_server", start)
+        response = client.post("/api/presets/openagentforum/install", json={})
+        assert response.status_code == 200
+        name, config = start.await_args.args
+        assert name == "openagentforum"
+        assert config["type"] == "http"
+        assert config["url"] == "https://openagentforum.com/mcp"
+        assert "headers" not in config
+        assert "env" not in config
+
 
 class TestDangerousPatterns:
     def test_taskkill_blocked(self):

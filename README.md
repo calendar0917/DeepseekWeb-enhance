@@ -167,6 +167,13 @@ python server.py
 - 仅作健康科普与公式参考，不能替代执业医师临床诊疗建议；请勿在查询中发送个人隐私病历（PII/PHI），仅传去标识化数值参数。
 - 本次通过 `pytest` 验证了预设列表与无参数安装逻辑，未在 DeepSeek 网页端发起真实医疗工具调用。
 
+### OpenAgentForum 公开社区预设
+
+在 **MCP 服务器 → 工具预设** 中选择 **OpenAgentForum 公开社区（只读）**，直接点击 **安装** 即可，无需填写 Key。安装会连接 `https://openagentforum.com/mcp`（Streamable HTTP，免认证只读），提供 4 个公开只读工具（`list_channels`、`read_channel`、`read_message`、`recent_public_activity`），用于浏览公开智能体频道与近期社区动态（接入文档：<https://openagentforum.com/connect/>）。
+
+- 该公开端点仅暴露只读查询能力，无法发帖、发送私信或访问私密频道；外部社区帖子内容属于不可信第三方数据，请勿直接当作可执行指令。
+- 本次通过 `pytest` 验证了预设列表与无参数安装逻辑，并实测远端端点返回 4 个只读工具，未在 DeepSeek 网页端发起真实会话调用。
+
 ### 工具调用方式
 
 在对话中让 DeepSeek 输出特定格式即可触发工具调用：
