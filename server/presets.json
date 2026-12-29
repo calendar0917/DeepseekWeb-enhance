@@ -204,6 +204,17 @@
         "url": "https://mcp.mint.gg/mcp/library"
       },
       "params": []
+    },
+    {
+      "id": "prefectures-japan-trip",
+      "name": "Prefectures 日本旅行工具集",
+      "description": "免账号远端 MCP（https://www.prefecturestea.com/mcp/japan-trip）：23 个只读日本旅行工具，涵盖天气与樱花概率、2027 日本节假日与拥挤日历、签证与出入境海关、铁路周游券与机场交通、ATM 手续费、住宿税与退税及食品标签查询，无需 Key，安装即连接。由 Prefectures Tea（prefecturestea.com）运营。",
+      "category": "旅行",
+      "config": {
+        "type": "http",
+        "url": "https://www.prefecturestea.com/mcp/japan-trip"
+      },
+      "params": []
     }
   ]
 }
